@@ -1,0 +1,5 @@
+site_name: Ontario Well Water and Hard Water Treatment
+docs_dir: docs
+theme: readthedocs
+nav:
+  - Home: index.md
